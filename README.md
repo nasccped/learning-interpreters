@@ -37,3 +37,9 @@ make jlox
 # runs the Main.class file located at the jlox (default) package on 'out' directory.
 java --class-path out jlox.Main
 ```
+
+## Challenges
+
+All applicable challenges overview can be checked at [`CHALLENGES.md`](./CHALLENGES.md). Since
+challenge solve follows chapter progression, implementations seems to follow _commit-history_
+concept instead of _file-per-chapter_. It helps to maintain the project cleaner.
