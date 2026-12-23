@@ -13,3 +13,27 @@ require some dependencies:
 - `Java` tools, also know as `jdk` (I'm using `openjdk17`, btw);
 - a `C` compiler (I'm using system's `CC` environment variable, but it can be customized through
   `Makefile`).
+
+## Usage
+
+Firstly, make sure to have all required dependencies (mentioned at [requirements](#requirements)
+section).
+
+Then, you'll need to clone the project:
+```sh
+git clone https://github.com/nasccped/learning-interpreters && cd learning-interpreters
+```
+
+All the outputs can be built with `Makefile`s recipes, consider running just `make` to get a short
+overview.
+
+Since the `C` sources compiles to machine code, it can be directly ran by passing the executable's
+path. `Java` outputs, otherwise, requires passing the `class path` since it's placed at a custom
+directory (`out`). A good example of `Java` source running is:
+```sh
+# compiles the jlox sources into 'out/jlox/**.class' path.
+make jlox
+
+# runs the Main.class file located at the jlox (default) package on 'out' directory.
+java --class-path out jlox.Main
+```
